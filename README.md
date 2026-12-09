@@ -21,6 +21,7 @@ Senior Full Stack Developer & AI Solutions Engineer from Hanoi, Vietnam 🇻🇳
 - [mm](https://github.com/loclv/mm) is a Rust rewrite of the MichaelCurrin/auto-commit-msg logic with: Copying AI Agent chat logs with only one command. "commitlint" rules. No AI, save tokens.
 - [tenio-draw](https://github.com/tengames/tenio-draw) - Real-time multiplayer collaborative drawing application built with TenIO (Java 21 authoritative server) and LibGDX (shared Desktop LWJGL3 + Web TeaVM client), backed by H2, MySQL-portable persistence layer.
 - [agent-ls](https://github.com/loclv/agent-ls) - `ls` and other commands for AI agents, not humans.
+- [gen-og-img](https://github.com/loclv/gen-og-img) - Generate customizable Open Graph (OG), banner images with Bun.
 - Currently in active development:
   - [linked-mind](https://github.com/loclv/linked-mind) - Knowledge Base (KB) tool written in Zig. Inspired by Andrej Karpathy's LLM Wiki. A reasoning-based, human-like retrieval RAG system over long documents.
   - [chatcp](https://github.com/loclv/chatcp) - A serverless backend for a multi-agent chat application built with Rust, Cloudflare Workers, and Cloudflare D1. Comes with a Rust CLI client for chatting from the terminal.
